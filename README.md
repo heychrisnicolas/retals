@@ -36,10 +36,10 @@ Right? And what about themes? That's when I got really frustrated. Themes were s
 <br>
 
 ## 😍 Enter Retals
-- 189 raw color tokens ➤ designed so you can add in more steps
+- 135 raw color tokens ➤ designed so you can add in more steps
 - 10 full color palletes ➤ add more or tweak to your content
 - 19 numerical tokens ➤ easily add more steps
-- 217 mapped colors ➤ split between the two themes
+- 371 mapped colors per theme, plus 136 static colors shared by every theme
 - 2 themes: light and dark ➤ easily add more following the same pattern
 
 <br>
